@@ -1,54 +1,60 @@
-EJECUCION 20261205_2242
+EJECUCION 20261206_2244
 
 RESUMEN
-Equity final: 979.19 (-2.1%)
-Max drawdown: -2.1%
-Pares vistos: 5194, pasan filtros: 6
+Equity final: 982.15 (-1.8%)
+Max drawdown: -1.9%
+Pares vistos: 5348, pasan filtros: 19
 Operaciones cerradas: 1, ganadoras: 0
-Ganancia media: +0.0%, perdida media: -26.0%
+Ganancia media: +0.0%, perdida media: -22.3%
 Motivos de descarte:
-   4796  volumen 1h < 50k$
-    361  sin par en DexScreener
+   4522  volumen 1h < 50k$
+    775  sin par en DexScreener
      21  top 10 holders > 20%
-     21  riesgo critico segun RugCheck
-     20  red de insiders detectada
-      8  mint no revocado
-      5  dev vinculado a rugs
-      5  LP no bloqueado
+     18  riesgo critico segun RugCheck
+     12  red de insiders detectada
+      6  mint no revocado
+      4  score 0.48 < 0.60
+      3  dev vinculado a rugs
       3  freeze authority activo
-      1  score 0.55 < 0.60
-      1  score 0.15 < 0.60
-      1  score 0.26 < 0.60
-      1  score 0.43 < 0.60
+      2  score 0.18 < 0.60
+      2  score 0.30 < 0.60
+      1  score 0.13 < 0.60
+      1  score 0.31 < 0.60
+      1  score 0.32 < 0.60
+      1  score 0.49 < 0.60
+      1  score 0.22 < 0.60
       1  score 0.33 < 0.60
+      1  score 0.27 < 0.60
+      1  score 0.16 < 0.60
+      1  score 0.10 < 0.60
+      1  score 0.45 < 0.60
 
 EMBUDO (de arriba abajo)
-  tokens vistos:               2241
-  evaluaciones con precio:     4833
-  con volumen >= 50k$:         37
-  pasan filtros de seguridad:  6
+  tokens vistos:               2180
+  evaluaciones con precio:     4573
+  con volumen >= 50k$:         51
+  pasan filtros de seguridad:  19
   aprobados por el Analyst:    1
   compras simuladas:           1
 
 SEGUIMIENTO (que paso con los tokens que llegaron al analisis)
-  n=  9  media   -34%  mediana   -40%  descartado: top 10 holders > 20%  (a 60 min)
-  n=  7  media    -3%  mediana    +0%  descartado: mint no revocado  (a 60 min)
-  n=  7  media   -32%  mediana   -51%  descartado: top 10 holders > 20%  (a 180 min)
-  n=  4  media   -21%  mediana    -5%  descartado: red de insiders detectada  (a 60 min)
-  n=  3  media    +1%  mediana    +1%  descartado: mint no revocado  (a 180 min)
-  n=  3  media    -4%  mediana    -6%  descartado: red de insiders detectada  (a 180 min)
-  n=  3  media   -61%  mediana   -76%  descartado: score bajo  (a 60 min)
-  n=  2  media   -46%  mediana   -46%  descartado: dev vinculado a rugs  (a 60 min)
-  n=  1  media   -99%  mediana   -99%  operado  (a 60 min)
-  n=  1  media   -80%  mediana   -80%  descartado: dev vinculado a rugs  (a 180 min)
-  n=  1  media   +28%  mediana   +28%  descartado: riesgo critico segun RugCheck  (a 60 min)
-  n=  1  media   -99%  mediana   -99%  operado  (a 180 min)
+  n= 15  media    +5%  mediana    -5%  descartado: score bajo  (a 60 min)
+  n= 13  media   -58%  mediana   -61%  descartado: top 10 holders > 20%  (a 60 min)
+  n= 11  media   -24%  mediana   -19%  descartado: score bajo  (a 180 min)
+  n=  9  media   -63%  mediana   -74%  descartado: top 10 holders > 20%  (a 180 min)
+  n=  6  media    -0%  mediana    -0%  descartado: mint no revocado  (a 60 min)
+  n=  5  media    -1%  mediana    -2%  descartado: riesgo critico segun RugCheck  (a 60 min)
+  n=  4  media   -22%  mediana    -7%  descartado: red de insiders detectada  (a 60 min)
+  n=  4  media    +0%  mediana    +0%  descartado: mint no revocado  (a 180 min)
+  n=  3  media    -8%  mediana    -3%  descartado: riesgo critico segun RugCheck  (a 180 min)
+  n=  3  media   -33%  mediana    +0%  descartado: red de insiders detectada  (a 180 min)
+  n=  1  media  +250%  mediana  +250%  operado  (a 60 min)
   sin datos de precio posterior: 0
 
 DIAGNOSTICO
-{"tokens_vistos": 2241, "evaluaciones": 4833, "con_volumen": 37, "rugcheck_llamadas": 37, "ws_reconexiones": 8, "sin_par": 361}
-known muestra: [["7kWsUH4UtBcBhAvip7a2RqqWz5taXY28B5ZD6vwD9tn9", {"name": "Pump Fun", "type": "AMM"}], ["C9NgnnGDd9runyjgYr232uhXkyyvZzUbYf8TYH6xd7Cn", {"name": "Creator", "type": "CREATOR"}], ["Ck3s4sveJbCD8F6Rnnwq33FqPAwNvXBWq7qnnAj89mMV", {"name": "Pump Fun", "type": "AMM"}]]
-websocket: [Errno 111] Connect call failed ('216.155.134.164', 443)
+{"tokens_vistos": 2180, "evaluaciones": 4573, "con_volumen": 51, "rugcheck_llamadas": 51, "sin_par": 775, "ws_reconexiones": 2}
+known muestra: [["2pD9VFkLPyRvTBRBcyq9wo6NWk8EEVf4i61EZTUPhvXN", {"name": "Pump Fun", "type": "AMM"}], ["4VTW6Lzr673YrB1LyyupR849TffrxpeBcVsffn2ikZ9y", {"name": "Creator", "type": "CREATOR"}], ["59EWfghfk3DKSGWW9z87De6SS4T2HnNCEsrtvsNxtYAV", {"name": "Printr Stake Pool", "type": "LOCKER"}]]
+websocket: server rejected WebSocket connection: HTTP 502
 rugcheck claves: ["creator", "creatorBalance", "creatorTokens", "deployPlatform", "detectedAt", "events", "fileMeta", "freezeAuthority", "graphInsidersDetected", "insiderNetworks", "knownAccounts", "launchpad", "lockerOwners", "lockerScanStatus", "lockers", "markets", "mint", "mintAuthority", "price", "risks", "rugged", "score", "score_normalised", "token", "tokenMeta", "tokenProgram", "tokenType", "token_extensions", "topHolders", "totalHolders", "totalLPProviders", "totalMarketLiquidity", "totalStableLiquidity", "transferFee", "validation", "verification"]
-rugcheck riesgos vistos: {"Creator history of rugged tokens": "danger", "Low Liquidity": "danger", "Mint Authority still enabled": "danger", "Freeze Authority still enabled": "danger", "Single holder ownership": "warn", "Mutable metadata": "warn", "Permanent Control Enabled": "danger", "Large Amount of LP Unlocked": "danger", "High holder concentration": "warn", "Missing file metadata": "warn"}
-rugcheck holder0: {"address": "R43y6x4ebCpKwY1gpJqXFKwbKuwkoXNaLpWFh9wFMAy", "amount": 640200901162428, "decimals": 6, "pct": 64.0200901162428, "uiAmount": 630994796.737928, "uiAmountString": "640200901.162428", "owner": "7kWsUH4UtBcBhAvip7a2RqqWz5taXY28B5ZD6vwD9tn9", "insider": false}
+rugcheck riesgos vistos: {"Low Liquidity": "danger", "Creator history of rugged tokens": "danger", "Mint Authority still enabled": "danger", "Permanent Control Enabled": "danger", "Freeze Authority still enabled": "danger", "Single holder ownership": "danger", "High holder concentration": "warn", "Mutable metadata": "warn", "Missing file metadata": "warn", "Top 10 holders high ownership": "danger", "High ownership": "danger"}
+rugcheck holder0: {"address": "CNC3keUeuYtwa6cmW371abicRswmwjAesc1eJWfNrV94", "amount": 955206884037009, "decimals": 6, "pct": 99.77451565316669, "uiAmount": 955206884.037009, "uiAmountString": "955206884.037009", "owner": "8YuVrAxdEA3xnbvweiKeWGkQMXRfWJMHDDCbK3rTfg1o", "insider": false}
