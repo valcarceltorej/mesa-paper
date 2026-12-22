@@ -1,53 +1,44 @@
-EJECUCION 20261221_0102
+EJECUCION 20261222_0310
 
 RESUMEN
 Equity final: 1000.00 (+0.0%)
 Max drawdown: 0.0%
-Pares vistos: 8410, pasan filtros: 3
+Pares vistos: 8205, pasan filtros: 1
 Operaciones cerradas: 0, ganadoras: 0
 Ganancia media: +0.0%, perdida media: +0.0%
 Motivos de descarte:
-   8019  volumen 1h < 50k$
-    325  sin par en DexScreener
-     37  top 10 holders > 20%
-     36  red de insiders detectada
-     36  riesgo critico segun RugCheck
-     17  mint no revocado
-      4  dev vinculado a rugs
-      3  sin datos de seguridad (no se opera)
-      1  score 0.21 < 0.60
-      1  score 0.31 < 0.60
-      1  score 0.45 < 0.60
+   7805  volumen 1h < 50k$
+    356  sin par en DexScreener
+     26  red de insiders detectada
+     20  top 10 holders > 20%
+      5  sin datos de seguridad (no se opera)
+      4  riesgo critico segun RugCheck
+      1  score 0.42 < 0.60
+      1  mint no revocado
 
 EMBUDO (de arriba abajo)
-  tokens vistos:               3539
-  evaluaciones con precio:     8085
-  con volumen >= 50k$:         68
-  pasan filtros de seguridad:  3
+  tokens vistos:               3692
+  evaluaciones con precio:     7849
+  con volumen >= 50k$:         44
+  pasan filtros de seguridad:  1
   aprobados por el Analyst:    0
   compras simuladas:           0
 
 SEGUIMIENTO (que paso con los tokens que llegaron al analisis)
-  n= 19  media   -31%  mediana   -25%  descartado: top 10 holders > 20%  (a 60 min)
-  n= 18  media    -4%  mediana    -2%  descartado: red de insiders detectada  (a 60 min)
-  n= 16  media    -0%  mediana    -0%  descartado: mint no revocado  (a 60 min)
-  n= 11  media   -11%  mediana    -3%  descartado: red de insiders detectada  (a 180 min)
-  n= 11  media   -29%  mediana   -46%  descartado: top 10 holders > 20%  (a 180 min)
-  n= 10  media    -0%  mediana    -1%  descartado: mint no revocado  (a 180 min)
-  n=  3  media    -2%  mediana    -1%  descartado: score bajo  (a 60 min)
-  n=  3  media    +0%  mediana    +0%  descartado: sin datos de seguridad (no se opera)  (a 60 min)
-  n=  3  media    -5%  mediana    -6%  descartado: score bajo  (a 180 min)
-  n=  2  media    +9%  mediana    +9%  descartado: volumen 1h < 50k$  (a 60 min)
-  n=  2  media    +0%  mediana    -0%  descartado: sin datos de seguridad (no se opera)  (a 180 min)
-  n=  1  media   -96%  mediana   -96%  descartado: volumen 1h < 50k$  (a 180 min)
-  n=  1  media   -11%  mediana   -11%  descartado: riesgo critico segun RugCheck  (a 60 min)
-  n=  1  media   -81%  mediana   -81%  descartado: dev vinculado a rugs  (a 60 min)
+  n= 19  media   -16%  mediana   -13%  descartado: top 10 holders > 20%  (a 60 min)
+  n= 16  media   -14%  mediana    +3%  descartado: red de insiders detectada  (a 60 min)
+  n=  8  media   -40%  mediana   -50%  descartado: red de insiders detectada  (a 180 min)
+  n=  7  media   -53%  mediana   -48%  descartado: top 10 holders > 20%  (a 180 min)
+  n=  4  media    +0%  mediana    +0%  descartado: sin datos de seguridad (no se opera)  (a 60 min)
+  n=  2  media    +0%  mediana    +0%  descartado: sin datos de seguridad (no se opera)  (a 180 min)
+  n=  1  media    -3%  mediana    -3%  descartado: score bajo  (a 60 min)
+  n=  1  media    -3%  mediana    -3%  descartado: score bajo  (a 180 min)
   sin datos de precio posterior: 0
 
 DIAGNOSTICO
-{"tokens_vistos": 3539, "evaluaciones": 8085, "con_volumen": 68, "rugcheck_llamadas": 68, "sin_par": 325, "ws_reconexiones": 1}
-known muestra: [["41ggepsFhgyP1nYPqmAbSWJeLh9zCZ9dtsEKWuk6etfm", {"name": "Printr Stake Pool", "type": "LOCKER"}], ["7UUbwSKAxKHAcCSWEJxbX9e7XdMbAFUrR87mBE6h8fvP", {"name": "Pump Fun AMM", "type": "AMM"}], ["8C7mBtz34pieGZgz9SCcyyCeLEYLrZnpzrCM7etC4YqX", {"name": "Pump Fun", "type": "AMM"}]]
+{"tokens_vistos": 3692, "evaluaciones": 7849, "con_volumen": 44, "rugcheck_llamadas": 44, "sin_par": 356, "ws_reconexiones": 1}
+known muestra: [["36jLHLwjTWWEmqj5pFuXpBnYX22351bU6JniJDv7LZ54", {"name": "Pump Fun", "type": "AMM"}], ["45qCD1vbvrLa1b7B8vVcqFMZRfGPJykgJPFRDXdEecR5", {"name": "Pump Fun", "type": "AMM"}], ["FAZsc7VaZeKPMvWRqkrd2ma2dQNZN5wZwomgmYky9G7B", {"name": "Printr Stake Pool", "type": "LOCKER"}]]
 websocket: no close frame received or sent
 rugcheck claves: ["creator", "creatorBalance", "creatorTokens", "deployPlatform", "detectedAt", "events", "fileMeta", "freezeAuthority", "graphInsidersDetected", "insiderNetworks", "knownAccounts", "launchpad", "lockerOwners", "lockerScanStatus", "lockers", "markets", "mint", "mintAuthority", "price", "risks", "rugged", "score", "score_normalised", "token", "tokenMeta", "tokenProgram", "tokenType", "token_extensions", "topHolders", "totalHolders", "totalLPProviders", "totalMarketLiquidity", "totalStableLiquidity", "transferFee", "validation", "verification"]
-rugcheck riesgos vistos: {"Low Liquidity": "danger", "Mint Authority still enabled": "danger", "Single holder ownership": "danger", "High holder concentration": "warn", "Missing file metadata": "warn", "Mutable metadata": "warn", "Copycat token": "warn", "Low amount of LP Providers": "warn", "Top 10 holders high ownership": "danger", "Creator history of rugged tokens": "danger", "High market cap per holder": "warn", "High ownership": "danger"}
-rugcheck holder0: {"address": "EFECiu61fm7MkVALp1Xw4o2qBzwm4ENDGphXHaa32DjJ", "amount": 935252785685773, "decimals": 6, "pct": 96.70670752446694, "uiAmount": 935252785.685773, "uiAmountString": "935252785.685773", "owner": "E591VsqhDDapmQctQW5z3KrZYx52S1ge3hktQ2hySwoi", "insider": false}
+rugcheck riesgos vistos: {"Mint Authority still enabled": "danger", "Permanent Control Enabled": "danger", "Freeze Authority still enabled": "danger", "Low Liquidity": "danger", "Mutable metadata": "warn", "Low amount of LP Providers": "warn", "Copycat token": "warn", "Single holder ownership": "danger", "High holder concentration": "warn"}
+rugcheck holder0: {"address": "3oY943WReXFtqhHPDekcYqc7MrD17u618CxxNRdNm2RX", "amount": 746427155956292, "decimals": 6, "pct": 74.6427155956292, "uiAmount": 746427155.956292, "uiAmountString": "746427155.956292", "owner": "36jLHLwjTWWEmqj5pFuXpBnYX22351bU6JniJDv7LZ54", "insider": false}
